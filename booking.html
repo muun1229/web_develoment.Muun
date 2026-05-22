@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Muun’s Nail Studio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="prices.html">Prices</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="tips.html">Tips</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html">Booking</a>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your full name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" placeholder="Enter your phone number">
+
+      <label for="service">Choose Service</label>
+      <select id="service">
+        <option value="">Select a service</option>
+        <option value="Manicure">Manicure</option>
+        <option value="Gel Nails">Gel Nails</option>
+        <option value="Acrylic Nails">Acrylic Nails</option>
+        <option value="Nail Art">Nail Art</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date">
+
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Write your message"></textarea>
+
+      <button type="submit">Submit Booking</button>
+    </form>
+
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Muun Nails. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

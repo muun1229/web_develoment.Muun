@@ -1,0 +1,32 @@
+<section class="content">
+  <h2>Nail Design Gallery</h2>
+  <p>Here are some of my favorite nail design ideas and styles.</p>
+
+  <div class="gallery">
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=800&auto=format&fit=crop" alt="Pink Nails">
+    </div>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=800&auto=format&fit=crop" alt="White Nails">
+    </div>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop" alt="Nail Art">
+    </div>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=800&auto=format&fit=crop" alt="Glossy Nails">
+    </div>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?q=80&w=800&auto=format&fit=crop" alt="Cute Nails">
+    </div>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=800&auto=format&fit=crop" alt="Luxury Nails">
+    </div>
+
+  </div>
+</section>
